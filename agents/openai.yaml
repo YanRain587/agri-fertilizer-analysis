@@ -1,0 +1,4 @@
+interface:
+  display_name: "水稻油菜新型肥料数据分析"
+  short_description: "稻油新型肥料试验的预处理、探索、建模与结论"
+  default_prompt: "Use $agri-fertilizer-analysis to analyze this rice or oilseed-rape fertilizer trial end to end and report evidence-grounded conclusions."

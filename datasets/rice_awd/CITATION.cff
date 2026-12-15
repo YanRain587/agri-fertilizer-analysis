@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it using these metadata."
+title: "Rice-AWD: trial data and figure code for alternate wetting and drying, nitrogen and lodging in irrigated rice"
+abstract: >-
+  Plot-level data and figure code from a four-year, two-season split-plot field
+  trial in central Taiwan (2019-2022, cultivar Tainung 71) comparing continuous
+  ponding with alternate wetting and drying across a nitrogen gradient, covering
+  water management, yield and yield components, canopy development, lodging,
+  grain quality and the derived decision analysis.
+type: dataset
+version: "1.0.1"
+date-released: "2026-08-27"
+license: CC-BY-4.0
+repository-code: "https://github.com/GeoAI-Sustainability-Lab/Rice-AWD"
+doi: 10.5281/zenodo.22121222
+keywords:
+  - alternate wetting and drying
+  - rice
+  - irrigation
+  - nitrogen management
+  - lodging
+  - water productivity
+  - Taiwan
+authors:
+  - family-names: "Hsu"
+    given-names: "Yu-Chun"
+    affiliation: "Department of Forestry and Smart Sustainable New Agriculture Research Center (SMARTer), National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Chiu"
+    given-names: "Ling-Ying"
+    affiliation: "Department of Agronomy, National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Wu"
+    given-names: "Ming-Hsun"
+    affiliation: "Department of Agronomy, National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Wu"
+    given-names: "Pei-Chen"
+    affiliation: "Crop Science Division, Taiwan Agricultural Research Institute, Ministry of Agriculture, Taichung, Taiwan"
+  - family-names: "Ding"
+    given-names: "Jhih-Yun"
+    affiliation: "Department of Agronomy, National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Lai"
+    given-names: "Ming-Hsin"
+    affiliation: "Crop Science Division, Taiwan Agricultural Research Institute, Ministry of Agriculture, Taichung, Taiwan"
+  - family-names: "Li"
+    given-names: "Chang-Pei"
+    affiliation: "Crop Science Division, Taiwan Agricultural Research Institute, Ministry of Agriculture, Taichung, Taiwan"
+  - family-names: "Wu"
+    given-names: "Dong-Hong"
+    affiliation: "Department of Agronomy, National Chung Hsing University, Taichung, Taiwan"

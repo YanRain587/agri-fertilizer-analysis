@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+*.zip
+*.tmp
+official-docs/
+data/raw/*
+data/processed/*
+outputs/*
