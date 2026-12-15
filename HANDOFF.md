@@ -106,17 +106,19 @@ Quarto 可执行程序也未检测到。
 https://github.com/YanRain587/agri-fertilizer-analysis
 ```
 
-目标可见性：私有。
+当前可见性：公开（Public）。
 
-截至本说明生成时：
+截至 2026-12-15 更新：
 
-- 尚未成功创建远程仓库；
-- 尚未推送任何文件；
-- 当前电脑已有 GitHub 登录凭据属于另一个账号，不能用于在 `YanRain587` 名下创建个人仓库；
-- 用户要求不下载 Git/GitHub CLI，采用网页版或复制压缩包到其他电脑后继续操作；
-- Codex 内置浏览器已打开 GitHub 新建仓库页面，但页面点击和账号登录需要用户完成。
+- 远程仓库已创建并启用 `main` 分支；
+- 已完成首次推送，仓库包含 Skill 文档、R 脚本、官方资料获取脚本和 Rice-AWD 真实水稻试验数据；
+- 本机项目目录为 `E:\agri-fertilizer-analysis`，已初始化 Git 并将 `origin` 指向上述仓库；
+- Codex 通过 `C:\Users\86155\.agents\skills\agri-fertilizer-analysis` 的目录联接访问 E 盘项目，Skill 文件实际保存在 E 盘；
+- 本机未下载或安装 R；后续建模时需要先安装 R 和所需 R 包。
 
-压缩包中的 `README.md` 已使用正确账号 `YanRain587` 写入克隆地址。
+### 已随仓库收录的公开数据
+
+`datasets/rice_awd/` 收录了来自 `GeoAI-Sustainability-Lab/Rice-AWD` 的真实水稻裂区试验数据，固定到提交 `a8b6c4276aeddbba3ef0b186d339d5e555f628e1`，数据许可为 CC BY 4.0。数据来源、SHA-256 校验值和使用边界见 `datasets/rice_awd/PROVENANCE.md`。
 
 ## 4. 在另一台电脑安装 Skill
 
