@@ -78,3 +78,9 @@ The methods are based on the README files, package manuals, vignettes, and examp
 ## Bundled public dataset
 
 A verified public rice nitrogen-gradient trial dataset is included under [`datasets/rice_awd/`](datasets/rice_awd/PROVENANCE.md). It comes from GeoAI-Sustainability-Lab/Rice-AWD at commit `a8b6c4276aeddbba3ef0b186d339d5e555f628e1`, is licensed CC BY 4.0, and is archived under DOI <https://doi.org/10.5281/zenodo.22121222>. The dataset is an external workflow example and does not represent the Yishizhuang/Yipingu base.
+
+## Project website
+
+Public project page: <https://yanrain587.github.io/agri-fertilizer-analysis/>
+
+The page documents the Skill workflow, verified official sources, the bundled Rice-AWD real trial dataset, data-audit results, and exploratory visualisations. Formal mixed-model inference and diagnostics remain pending until R is installed; no conclusions are reported beyond the evidence limits.
